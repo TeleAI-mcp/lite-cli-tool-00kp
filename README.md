@@ -1,2 +1,3 @@
-# lite-cli-tool-00kp
-Automated issue comment bot repository
+# Lite Cli Tool 00Kp
+
+Automated issue comment bot repository.
